@@ -1,0 +1,1 @@
+Publish all five application files together at a separate HTTPS static hosting address. Never upload to the store host. Existing local HTML data must be exported as JSON and restored manually. Reports exclude private notes. No live sync or remote access. Test installation, offline reload, persistence and backup before real use.
